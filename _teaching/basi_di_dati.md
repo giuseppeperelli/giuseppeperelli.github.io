@@ -138,6 +138,7 @@ Se un componente del gruppo non supera l'orale successivo alla discussione del p
  - **23-11-2026** - Recap di definizioni e risultati preparatori alla decomposizione.
  - **26-11-2026** - Decomposizioni che preservano le dipendenze funzionali.
  - **27-11-2026** - Esercitazione sulla Progettazione Logica.
+ - **30-11-2026** - Decomposizioni che hanno un join senza perdita.
 
 
 ------
