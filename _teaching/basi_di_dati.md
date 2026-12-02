@@ -84,12 +84,17 @@ L'attività di tutoraggio si svolge a partire dal 12 Novembre tutte le settimane
 
 #### Modalità d'esame
 
-L'esame sarà costituito da un **progetto di base di dati** che può essere sviluppato in gruppo (*Max 4 studenti*)  da un **orale individuale**.
+L'esame sarà costituito da un **progetto di base di dati** che può essere sviluppato in gruppo (*Max 4 studenti*)  da un **orale individuale** comprendente una **discussione** (*individuale*) del progetto e un'**interrogazione** sui concetti, le definizioni, e i teoremi affrontati durante il corso..
 
-Il progetto consiste nella formulazione di un modello dettagliato di base di dati, comprendente la sua strutturazione logica, la specifica dei vincoli di integrità e la sua normalizzazione. Inoltre è richiesta l'implementazione di query SQL sui dati progettati.
-La prova orale consiste nella **discussione** (*individuale*) del progetto e un'**interrogazione** sui concetti, le definizioni, e i teoremi affrontati durante il corso.
+La consegna del progetto consisterà in un elaborato contenente le seguenti sezioni:
+  - Analisi dei requisiti ed elaborazione delle porzioni che si prestano a diverse interpretazioni;
+  - Progettazione concettuale e relativo diagramma E-R con dizionario dei dati ed elenco dei vincoli (in linguaggio naturale);
+  - Ristrutturazione del diagramma E-R con motivazione delle scelte effettuate e relativo dizionario dei dati ed elenco dei vincoli;
+  - Traduzione nel modello logico relazionale con motivazione delle scelte effettuate;
+  - Traduzione in tabelle SQL per la creazione di una base di dati attiva con implementazione completa dei vincoli individuati;
+  - Codice SQL delle query richieste dalla traccia.
 
-Per quanto riguarda il progetto, il protocollo è il seguente:
+Per quanto riguarda l'assegnazione e la consegna del progetto, il protocollo è il seguente:
 
  - Non è necessario comunicare in anticipo la composizione dei gruppi;
 
@@ -105,9 +110,11 @@ Per quanto riguarda il progetto, il protocollo è il seguente:
 
  - L'esame orale è individuale: comprende la discussione preliminare del progetto e,  in seguito all'eventuale risultato positivo, domande su tutto il programma del corso. **Ogni componente del gruppo deve dimostrare di conoscere i dettagli del progetto nella sua interezza e deve rispondere a qualunque domanda ad esso relativa**.
 
-Se un componente del gruppo non supera la discussione del progetto, deve *ripetere il progetto* con eventualmente un altro gruppo o da solo
+Se un componente del gruppo non supera la discussione del progetto, deve *ripetere il progetto* con eventualmente un altro gruppo o da solo.
 
-Se un componente del gruppo non supera l'orale successivo alla discussione del progetto, dovrà ripetere il solo orale nel primo appello utile seguente (anche in una sessione diversa)
+Se un componente del gruppo non supera l'orale successivo alla discussione del progetto, dovrà ripetere il solo orale nel primo appello utile seguente (anche in una sessione diversa).
+
+
 
 
 #### Diario del Corso
