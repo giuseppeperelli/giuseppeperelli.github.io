@@ -146,6 +146,7 @@ Se un componente del gruppo non supera l'orale successivo alla discussione del p
  - **26-11-2026** - Decomposizioni che preservano le dipendenze funzionali.
  - **27-11-2026** - Esercitazione sulla Progettazione Logica.
  - **30-11-2026** - Decomposizioni che hanno un join senza perdita.
+ - **03-12-2026** - Copertura minimale.
 
 
 ------
