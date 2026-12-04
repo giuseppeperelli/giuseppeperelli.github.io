@@ -28,6 +28,8 @@ category: current
 
 ##### **<span style="color:red">AVVISI</span>**
 
+- Vi ricordo che la lezione di Lunedì *7 Dicembre 2026* **non si terrà** e che il corso riprenderà regolarmente con la lezione di Giovedì *10 Dicembre 2026*.
+
 - Vi ricordo che da Mercoledì *28 Ottobre 2026 a Martedì 3 Novembre* è stata approvata la **settimana di sospensione della didattica** per consentire lo svolgimento degli appelli straordinari e delle eventuali prove d'esonero. Per quanto riguarda il nostro corso, saltano le lezioni di:
   - Giovedì 29 Ottobre 15:00-17:00
   - Venerdì 30 Ottobre 13:00-16:00
