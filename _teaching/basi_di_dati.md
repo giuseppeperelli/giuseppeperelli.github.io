@@ -149,6 +149,7 @@ Se un componente del gruppo non supera l'orale successivo alla discussione del p
  - **27-11-2026** - Esercitazione sulla Progettazione Logica.
  - **30-11-2026** - Decomposizioni che hanno un join senza perdita.
  - **03-12-2026** - Copertura minimale.
+ - **04-12-2026** - Esercitazione sulla creazione di DB in SQL.
 
 
 ------
