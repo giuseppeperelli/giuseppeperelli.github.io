@@ -154,6 +154,8 @@ Se un componente del gruppo non supera l'orale successivo alla discussione del p
  - **11-12-2026** - Esercitazione sulla teoria relazionale.
  - **14-12-2026** - Organizzazione fisica: principi generali. Organizzazione Heap, Sequenziale e Hash.
  - **17-12-2026** - Organizzazione fisica: principi generali. Organizzazione ISAM e B-tree.
+ - **18-12-2026** - Riepilogo di alcuni contenuti del corso: dimostrazione dell'equivalenza \\(F^A = F^+\\).
+
 
 ------
 
